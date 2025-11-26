@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Rectangle Properties/Rectangle Properties.vcxproj" Id="e1ad83e6-ff8d-4960-8516-175e44c0affe" />
+</Solution>
